@@ -1,0 +1,45 @@
+body
+{
+    font-family:Arial;
+    margin:0;
+    padding:20px;
+    background:#ebe7e7
+}
+header,.card,form,table,section
+{
+    margin-bottom:15px
+}
+.stats
+{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+    gap:10px
+}
+.card,form,section
+{
+    background:#fff;
+    padding:15px;
+    border-radius:10px
+}
+table
+{
+    width:100%;
+    border-collapse:collapse;
+    background:#fff
+}
+th,td
+{
+    border:1px solid #ddd;
+    padding:8px
+}
+.dark
+{
+    background:#000000;
+    color:#fff
+}
+.dark .card,.dark form,.dark section,.dark table
+{
+    background:#000000;
+    color:#fff
+}
+@media(max-width:768px){.stats{grid-template-columns:1fr}}
